@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>China Regional Civilization Systems · 中国区域文明系统</title>
+
+<!-- SEO · GEO -->
+<meta name="description" content="A systems-level study of China's regional civilization structures — Beijing-Tianjin-Hebei, Yangtze Delta, Pearl Delta, Shanghai, Hong Kong — and the geography, infrastructure, and incentives that shape their distinct economic cultures.">
+<meta name="keywords" content="China regions, Beijing, Shanghai, Hong Kong, Pearl River Delta, Yangtze Delta, Jingjinji, regional economics, urban systems, political center, maritime economy, social psychology, regional culture, 京津冀, 长三角, 珠三角, 上海, 香港">
+<meta name="author" content="Gewenbo">
+<link rel="canonical" href="https://china-regional-systems.psyverse.fun/">
+<link rel="alternate" hreflang="en" href="https://china-regional-systems.psyverse.fun/">
+<link rel="alternate" hreflang="zh-CN" href="https://china-regional-systems.psyverse.fun/">
+<link rel="alternate" hreflang="x-default" href="https://china-regional-systems.psyverse.fun/">
+
+<meta property="og:title" content="China Regional Civilization Systems">
+<meta property="og:description" content="Political capitals, maritime economies, and the structural geography of modern Chinese regional civilization.">
+<meta property="og:url" content="https://china-regional-systems.psyverse.fun/">
+<meta property="og:site_name" content="Psyverse">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="China Regional Civilization Systems">
+<meta name="twitter:description" content="Beijing · Yangtze · Pearl · HK · Shanghai — geography, incentives, institutions.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0e1219">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "China Regional Civilization Systems",
+  "alternateName": "中国区域文明系统",
+  "description": "Systems-level study of regional civilization structures across modern China.",
+  "url": "https://china-regional-systems.psyverse.fun/",
+  "inLanguage": ["en", "zh-CN"],
+  "author": { "@type": "Person", "name": "Gewenbo", "url": "https://psyverse.fun/" },
+  "publisher": { "@type": "Organization", "name": "Psyverse", "url": "https://psyverse.fun/" }
+}
+</script>
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230e1219'/><circle cx='16' cy='16' r='10' fill='none' stroke='%23e6e2d3' stroke-width='1'/><path d='M16,6 L16,26 M6,16 L26,16' stroke='%23e6e2d3' stroke-width='0.6' opacity='0.4'/><circle cx='16' cy='8' r='2.4' fill='%23c93a3a'/><circle cx='24' cy='16' r='2.4' fill='%233a9b9b'/><circle cx='16' cy='24' r='2.4' fill='%23d65484'/><circle cx='8' cy='16' r='2.4' fill='%23d4a017'/></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Sora:wght@300;400;500;600&family=Fira+Code:wght@400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+
+<!-- Analytics -->
+<script src="https://analytics-dashboard-two-blue.vercel.app/tracker.js" defer></script>
+</head>
+<body>
+
+<!-- ─── Topbar ─────────────────────────────── -->
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      <span lang="en">Regional Systems</span>
+      <span lang="zh">区域文明系统</span>
+      <small>CN·001</small>
+    </div>
+    <nav class="nav">
+      <a href="#regions"><span lang="en">Regions</span><span lang="zh">区域</span></a>
+      <a href="#power"><span lang="en">Power ↔ Trade</span><span lang="zh">权力 ↔ 贸易</span></a>
+      <a href="#history"><span lang="en">History</span><span lang="zh">历史</span></a>
+      <a href="#poverty"><span lang="en">Capital Belt</span><span lang="zh">环京</span></a>
+      <a href="#maritime"><span lang="en">Maritime</span><span lang="zh">海派</span></a>
+      <a href="#psych"><span lang="en">Psychology</span><span lang="zh">心理</span></a>
+      <a href="#future"><span lang="en">Future</span><span lang="zh">未来</span></a>
+      <a href="#ai"><span lang="en">Geographer</span><span lang="zh">地理学家</span></a>
+    </nav>
+    <div class="controls">
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button data-lang-set="en" class="active">EN</button>
+        <button data-lang-set="zh">中文</button>
+      </div>
+      <div class="theme-toggle" role="group" aria-label="Theme">
+        <button data-theme-set="dark" class="active">Dark</button>
+        <button data-theme-set="light">Light</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ─── Hero ─────────────────────────────── -->
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-eyebrow">
+      <span class="dot" style="background:var(--beijing)"></span>
+      <span class="dot" style="background:var(--yangtze)"></span>
+      <span class="dot" style="background:var(--pearl)"></span>
+      <span class="dot" style="background:var(--hk)"></span>
+      &nbsp;
+      <span lang="en">Five regional systems · One country · Different incentives</span>
+      <span lang="zh">五大区域系统 · 同一国家 · 不同激励</span>
+    </div>
+    <h1>
+      <span lang="en">Why <em>Beijing</em>, <em class="y">Shanghai</em>,<br><em class="p">Guangzhou</em>, and <em class="h">Hong Kong</em><br>think differently.</span>
+      <span lang="zh"><em>北京</em>、<em class="y">上海</em>、<em class="p">广州</em>、<em class="h">香港</em>——为何思维方式不同。</span>
+    </h1>
+    <p class="hero-sub">
+      <span lang="en">Not stereotypes. Not insults. A structural reading of how geography, state structure, trade access, migration history, and infrastructure produce distinct economic cultures inside one nation. Read this site as a map of incentives, not of people.</span>
+      <span lang="zh">不是刻板印象,不是嘲讽。这是一份关于地理、国家结构、贸易通道、移民史与基础设施如何在同一国家之内塑造出不同经济文化的结构性阅读。请把本站理解为激励的地图,而非对人的评判。</span>
+    </p>
+    <div class="hero-meta">
+      <span><span lang="en">5 regions</span><span lang="zh">5 个区域</span></span>
+      <span><span lang="en">10 modules</span><span lang="zh">10 个模块</span></span>
+      <span><span lang="en">Bilingual EN · 中文</span><span lang="zh">中英双语</span></span>
+      <span><span lang="en">Systems analysis</span><span lang="zh">系统分析</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Module 1 · Regions Map ─────────────────────────────── -->
+<section class="module" id="regions">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-tag"><span lang="en">Module 01 · Regions</span><span lang="zh">模块 01 · 区域</span></div>
+      <div>
+        <h2><span lang="en">The five-region map</span><span lang="zh">五区图</span></h2>
+        <p class="section-lede">
+          <span lang="en">Most of China&apos;s economic gravity sits inside three coastal megaregions plus two embedded city-systems. Together they hold a quarter of the population and produce more than half of national GDP. Below: the spine of the system.</span>
+          <span lang="zh">中国经济引力的多数集中于沿海的三大巨型都市区加上两个嵌入式城市系统。它们合计承载约四分之一人口,产出超过全国 GDP 的一半。下图为体系的脊柱。</span>
+        </p>
+      </div>
+    </div>
+
+    <div class="map-card">
+      <div class="map-svg-wrap">
+        <svg class="map-svg" viewBox="0 0 1200 720" role="img" aria-label="China five regions map">
+          <!-- Background -->
+          <rect width="1200" height="720" fill="#0a0e15"/>
+
+          <!-- Stylized eastern coast -->
+          <path d="M0,0 L1200,0 L1200,720 L260,720 L300,650 L340,580 L370,500 L390,420 L420,340 L460,260 L500,200 L560,160 L640,130 L740,100 L820,80 L900,70 L1000,55 L1100,40 L1200,30 L1200,0 Z" fill="none"/>
+          <path d="M0,720 L260,720 L300,650 L340,580 L370,500 L390,420 L420,340 L460,260 L500,200 L560,160 L640,130 L740,100 L820,80 L900,70 L1000,55 L1100,40 L1200,30 L1200,720 Z"
+                fill="#141a26" stroke="#2a3242" stroke-width="1"/>
+
+          <!-- Rivers -->
+          <g stroke="#3a9b9b" stroke-width="1.4" fill="none" opacity="0.55">
+            <!-- Yellow R. -->
+            <path d="M120,300 Q260,310 380,330 Q450,340 510,360"/>
+            <!-- Yangtze -->
+            <path d="M40,460 Q200,440 380,440 Q500,440 600,440"/>
+            <!-- Pearl -->
+            <path d="M40,620 Q160,605 280,600 Q360,597 410,602"/>
+          </g>
+          <g font-family="Fira Code" font-size="10" fill="#3a9b9b" opacity="0.7">
+            <text x="430" y="350">Yellow R. · 黄河</text>
+            <text x="500" y="430">Yangtze · 长江</text>
+            <text x="370" y="595">Pearl · 珠江</text>
+          </g>
+
+          <!-- Beijing-Tianjin-Hebei region -->
+          <g>
+            <ellipse cx="540" cy="240" rx="125" ry="62" fill="#c93a3a" fill-opacity="0.10" stroke="#c93a3a" stroke-width="1.2"/>
+            <text x="540" y="170" text-anchor="middle" font-family="Playfair Display" font-style="italic" font-size="22" fill="#c93a3a">Beijing-Tianjin-Hebei</text>
+            <text x="540" y="190" text-anchor="middle" font-family="Fira Code" font-size="11" fill="#c93a3a" letter-spacing="0.1em">京津冀 · JINGJINJI</text>
+            <!-- Beijing -->
+            <circle cx="510" cy="225" r="8" fill="#c93a3a"/>
+            <text x="525" y="230" font-family="Playfair Display" font-size="14" fill="#e6e2d3">Beijing · 北京</text>
+            <!-- Tianjin -->
+            <circle cx="585" cy="255" r="6" fill="#c93a3a"/>
+            <text x="595" y="260" font-family="Playfair Display" font-size="12" fill="#e6e2d3">Tianjin · 天津</text>
+            <!-- Shijiazhuang -->
+            <circle cx="490" cy="280" r="3.5" fill="#c93a3a"/>
+            <text x="430" y="285" font-family="Fira Code" font-size="10" fill="#a9aebd">Shijiazhuang · 石家庄</text>
+            <!-- Capital extraction halo -->
+            <circle cx="510" cy="225" r="60" fill="none" stroke="#c93a3a" stroke-width="0.8" stroke-dasharray="3 4" opacity="0.6"/>
+          </g>
+
+          <!-- Yangtze River Delta -->
+          <g>
+            <ellipse cx="710" cy="425" rx="105" ry="60" fill="#3a9b9b" fill-opacity="0.10" stroke="#3a9b9b" stroke-width="1.2"/>
+            <text x="710" y="365" text-anchor="middle" font-family="Playfair Display" font-style="italic" font-size="22" fill="#3a9b9b">Yangtze River Delta</text>
+            <text x="710" y="385" text-anchor="middle" font-family="Fira Code" font-size="11" fill="#3a9b9b" letter-spacing="0.1em">长三角 · YANGTZE</text>
+            <!-- Shanghai -->
+            <circle cx="775" cy="425" r="9" fill="#3a9b9b"/>
+            <circle cx="775" cy="425" r="16" fill="none" stroke="#3a9b9b" stroke-width="1" opacity="0.7"/>
+            <text x="788" y="430" font-family="Playfair Display" font-size="14" fill="#e6e2d3">Shanghai · 上海</text>
+            <!-- Nanjing -->
+            <circle cx="640" cy="415" r="5" fill="#3a9b9b"/>
+            <text x="600" y="408" font-family="Playfair Display" font-size="12" fill="#e6e2d3" text-anchor="end">Nanjing · 南京</text>
+            <!-- Hangzhou / Suzhou / Ningbo -->
+            <circle cx="730" cy="455" r="4" fill="#3a9b9b"/>
+            <text x="740" y="464" font-family="Fira Code" font-size="10" fill="#a9aebd">Hangzhou · 杭州</text>
+            <circle cx="745" cy="430" r="3" fill="#3a9b9b"/>
+            <text x="752" y="423" font-family="Fira Code" font-size="10" fill="#a9aebd">Suzhou · 苏州</text>
+          </g>
+
+          <!-- Pearl River Delta + Hong Kong -->
+          <g>
+            <ellipse cx="500" cy="610" rx="95" ry="50" fill="#d65484" fill-opacity="0.10" stroke="#d65484" stroke-width="1.2"/>
+            <text x="500" y="565" text-anchor="middle" font-family="Playfair Display" font-style="italic" font-size="22" fill="#d65484">Pearl River Delta</text>
+            <text x="500" y="585" text-anchor="middle" font-family="Fira Code" font-size="11" fill="#d65484" letter-spacing="0.1em">珠三角 · PEARL</text>
+            <!-- Guangzhou -->
+            <circle cx="465" cy="610" r="7" fill="#d65484"/>
+            <text x="425" y="605" font-family="Playfair Display" font-size="14" fill="#e6e2d3" text-anchor="end">Guangzhou · 广州</text>
+            <!-- Shenzhen -->
+            <circle cx="510" cy="630" r="7" fill="#d65484"/>
+            <text x="520" y="635" font-family="Playfair Display" font-size="12" fill="#e6e2d3">Shenzhen · 深圳</text>
+            <!-- Foshan, Dongguan, Zhuhai -->
+            <circle cx="450" cy="625" r="3" fill="#d65484"/>
+            <circle cx="490" cy="615" r="3" fill="#d65484"/>
+            <circle cx="475" cy="650" r="3" fill="#d65484"/>
+          </g>
+
+          <!-- Hong Kong -->
+          <g>
+            <circle cx="540" cy="660" r="9" fill="#d4a017"/>
+            <circle cx="540" cy="660" r="20" fill="none" stroke="#d4a017" stroke-width="1" stroke-dasharray="3 3" opacity="0.7"/>
+            <text x="555" y="665" font-family="Playfair Display" font-size="14" fill="#e6e2d3">Hong Kong · 香港</text>
+            <text x="555" y="678" font-family="Fira Code" font-size="9" fill="#d4a017">SAR · cosmopolitan port</text>
+          </g>
+
+          <!-- Trade arc -->
+          <path d="M775,425 Q900,500 750,580 Q620,660 540,660"
+                stroke="#d4a017" stroke-width="1.2" fill="none" stroke-dasharray="5 4" opacity="0.65"/>
+          <text x="900" y="540" font-family="Fira Code" font-size="10" fill="#d4a017">trade arc</text>
+
+          <!-- Migration arrows (inland → coast) -->
+          <g stroke="#7a8595" stroke-width="1.2" fill="none" opacity="0.6">
+            <path d="M180,420 Q360,440 520,440" marker-end="url(#arr)"/>
+            <path d="M150,520 Q260,550 380,580" marker-end="url(#arr)"/>
+            <path d="M200,300 Q330,300 440,290" marker-end="url(#arr)"/>
+          </g>
+          <defs>
+            <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+              <path d="M0,0 L10,5 L0,10 Z" fill="#7a8595"/>
+            </marker>
+          </defs>
+          <text x="200" y="340" font-family="Fira Code" font-size="10" fill="#7a8595">internal migration · 流动人口</text>
+
+          <!-- Compass -->
+          <g transform="translate(80,60)">
+            <circle r="22" fill="none" stroke="#7a8595" stroke-width="1"/>
+            <line x1="0" y1="-22" x2="0" y2="22" stroke="#7a8595" stroke-width="1"/>
+            <line x1="-22" y1="0" x2="22" y2="0" stroke="#7a8595" stroke-width="1"/>
+            <text x="0" y="-30" text-anchor="middle" fill="#a9aebd" font-family="Fira Code" font-size="11">N</text>
+          </g>
+
+          <!-- Inland label -->
+          <text x="180" y="180" font-family="Playfair Display" font-style="italic" font-size="18" fill="#7a8595" opacity="0.7">inland China</text>
+          <text x="180" y="200" font-family="Fira Code" font-size="11" fill="#7a8595" opacity="0.7">内陆中国</text>
+        </svg>
+      </div>
+      <div class="map-legend">
+        <span><i class="swatch" style="background:#c93a3a"></i><span lang="en">Political-administrative center</span><span lang="zh">政治行政中心</span></span>
+        <span><i class="swatch" style="background:#3a9b9b"></i><span lang="en">River-mouth commercial cluster</span><span lang="zh">江口商业群</span></span>
+        <span><i class="swatch" style="background:#d65484"></i><span lang="en">Manufacturing-export delta</span><span lang="zh">制造出口三角洲</span></span>
+        <span><i class="swatch" style="background:#d4a017"></i><span lang="en">SAR / city-state port</span><span lang="zh">特区/城邦港</span></span>
+        <span><i class="swatch" style="background:#7a8595"></i><span lang="en">Migration flow</span><span lang="zh">迁徙流</span></span>
+      </div>
+    </div>
+
+    <div class="region-grid" id="regionGrid" style="margin-top: 24px;"></div>
+  </div>
+</section>
+
+<!-- ─── Module 2 · Power vs Trade ─────────────────────────────── -->
+<section class="module" id="power">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-tag"><span lang="en">Module 02 · Power ↔ Trade</span><span lang="zh">模块 02 · 权力 ↔ 贸易</span></div>
+      <div>
+        <h2><span lang="en">Two attractors, one country</span><span lang="zh">两种吸引子,同一国家</span></h2>
+        <p class="section-lede">
+          <span lang="en">Most major economies have either a political capital or a financial capital — rarely both at full scale, rarely far apart. China holds them deliberately separate. Beijing administers; the coast trades. The result is two different attractor basins for talent, capital, and ambition, both functioning at world scale within the same state.</span>
+          <span lang="zh">多数主要经济体或拥有政治首都、或拥有金融中心——很少两者并重,也很少彼此远离。中国有意将两者分置。北京治理,沿海贸易。其结果是两个不同的吸引子盆地,同时承载世界级人才、资本与抱负。</span>
+        </p>
+      </div>
+    </div>
+    <table class="comp-table">
+      <thead>
+        <tr>
+          <th><span lang="en">Dimension</span><span lang="zh">维度</span></th>
+          <th class="col-beijing"><span lang="en">Political center (Beijing)</span><span lang="zh">政治中心(北京)</span></th>
+          <th class="col-yangtze"><span lang="en">Trade-finance (Shanghai/HK)</span><span lang="zh">贸易金融(沪/港)</span></th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ─── Module 3 · Historical trajectories ─────────────────────────────── -->
+<section class="module" id="history">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-tag"><span lang="en">Module 03 · History</span><span lang="zh">模块 03 · 历史轨迹</span></div>
+      <div>
+        <h2><span lang="en">How the regions were made</span><span lang="zh">区域如何被造就</span></h2>
+        <p class="section-lede">
+          <span lang="en">Each region carries an inheritance: Beijing&apos;s 800-year run as imperial capital; the Yangtze Delta&apos;s millennium of grain-and-silk commercialism; the Pearl Delta&apos;s diaspora-fed mercantile geography; Shanghai&apos;s treaty-port modernization; Hong Kong&apos;s 150-year status as a colonial financial enclave. Today&apos;s differences are not new. They are the latest layer.</span>
+          <span lang="zh">每个区域都承继着遗产:北京八百年帝都;长三角千年米丝商业;珠三角侨乡市场地理;上海百年通商口岸的现代化;香港百五十年的殖民金融飞地。今日的差异并非新生,而是最新的一层。</span>
+        </p>
+      </div>
+    </div>
+    <div class="card-row" id="historyCards"></div>
+  </div>
+</section>
+
+<!-- ─── Module 4 · Capital belt ─────────────────────────────── -->
+<section class="module" id="poverty">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-tag"><span lang="en">Module 04 · Capital Belt</span><span lang="zh">模块 04 · 环京带</span></div>
+      <div>
+        <h2><span lang="en">Why the ring around Beijing is structurally thinner</span><span lang="zh">环京带为何结构上相对薄弱</span></h2>
+        <p class="section-lede">
+          <span lang="en">The counties immediately surrounding Beijing are, on average, less wealthy than counties at similar distances from Shanghai or Guangzhou. This is not about people; it is about geography, water, terrain, and capital-extraction dynamics. Three structural causes are visible in the data.</span>
+          <span lang="zh">紧邻北京的县,平均富裕程度低于距上海或广州相同距离的县。这与人无关,而与地理、水、地形以及资本抽取动力有关。数据中可见三类结构性成因。</span>
+        </p>
+      </div>
+    </div>
+    <div class="card-row" id="povertyCards"></div>
+  </div>
+</section>
+
+<!-- ─── Module 5 · Maritime civilization ─────────────────────────────── -->
+<section class="module" id="maritime">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-tag"><span lang="en">Module 05 · Maritime</span><span lang="zh">模块 05 · 海派文明</span></div>
+      <div>
+        <h2><span lang="en">Shanghai and Hong Kong as a single maritime layer</span><span lang="zh">上海与香港作为同一海派层</span></h2>
+        <p class="section-lede">
+          <span lang="en">Shanghai and Hong Kong are usually narrated as rivals — and at the level of finance they sometimes are. But structurally they share a category: deep-water port plus foreign-concession history plus diaspora-anchored capital plus rule-of-contract institutions. Both became cosmopolitan because the same global trading system selected for the same set of capabilities.</span>
+          <span lang="zh">上海与香港常被叙述为对手——金融层面有时确实如此。但在结构上,它们属于同一类别:深水港 + 外国租界史 + 侨乡资本根脉 + 契约规则制度。两者皆走向都市国际化,因为同一全球贸易体系选择了同一组能力。</span>
+        </p>
+      </div>
+    </div>
+    <div class="card-row" id="maritimeCards"></div>
+  </div>
+</section>
+
+<!-- ─── Module 6 · Social psychology ─────────────────────────────── -->
+<section class="module" id="psych">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-tag"><span lang="en">Module 06 · Psychology</span><span lang="zh">模块 06 · 制度心理</span></div>
+      <div>
+        <h2><span lang="en">Tendencies, not stereotypes</span><span lang="zh">倾向,而非刻板印象</span></h2>
+        <p class="section-lede">
+          <span lang="en">If a city&apos;s dominant employer is government, talent allocates time toward signalling reliability and political alignment. If the dominant employer is a global trading firm, talent allocates time toward negotiation, deal flow, and cross-cultural fluency. Same human, different incentive surface, different observable behaviour. Below: tendencies generated by the system, not claims about individuals.</span>
+          <span lang="zh">若一座城市的主要雇主是政府,人才便向可靠信号与政治对齐分配时间;若主要雇主是全球贸易公司,人才便向谈判、机会流与跨文化能力分配时间。同样的人,激励界面不同,可观察行为便不同。下文为系统所生成的倾向,而非对个人的论断。</span>
+        </p>
+      </div>
+    </div>
+    <div class="bar-rows" id="psychBars"></div>
+  </div>
+</section>
+
+<!-- ─── Module 7 · Education / migration ─────────────────────────────── -->
+<section class="module" id="talent">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-tag"><span lang="en">Module 07 · Talent Flow</span><span lang="zh">模块 07 · 人才流</span></div>
+      <div>
+        <h2><span lang="en">Where universities sit, where graduates go</span><span lang="zh">大学所在,毕业生所往</span></h2>
+        <p class="section-lede">
+          <span lang="en">University concentration and graduate-destination data tell a different story than population data. Beijing trains the most elite graduates per capita; a growing share of them migrate south after graduation. Shanghai retains nearly all of its own and absorbs additional talent from inland provinces. Shenzhen is unusual — it imports talent it does not train.</span>
+          <span lang="zh">高校密度与毕业生流向数据,讲的是与人口数据不同的故事。北京人均培养出最多顶级毕业生,但其中越来越多者毕业后南下。上海几乎留住自家毕业生,并吸纳来自内陆的额外人才。深圳特殊——大量引进它并不培养的人才。</span>
+        </p>
+      </div>
+    </div>
+    <div class="flow-viz">
+      <svg viewBox="0 0 1200 320" role="img" aria-label="Talent flow Sankey">
+        <g font-family="Fira Code" font-size="11" fill="#a9aebd">
+          <!-- Source nodes -->
+          <rect x="40" y="40" width="14" height="40" fill="#c93a3a"/>
+          <text x="60" y="60" fill="#e6e2d3" font-family="Playfair Display" font-size="14">Beijing universities · 北京高校</text>
+          <text x="60" y="76" font-size="10">(Tsinghua, Peking, Beihang …)</text>
+
+          <rect x="40" y="120" width="14" height="34" fill="#3a9b9b"/>
+          <text x="60" y="140" fill="#e6e2d3" font-family="Playfair Display" font-size="14">Yangtze universities · 长三角高校</text>
+          <text x="60" y="155" font-size="10">(Fudan, Jiaotong, Zhejiang, NJU …)</text>
+
+          <rect x="40" y="200" width="14" height="30" fill="#d65484"/>
+          <text x="60" y="218" fill="#e6e2d3" font-family="Playfair Display" font-size="14">Pearl &amp; HK universities · 粤港高校</text>
+          <text x="60" y="232" font-size="10">(SYSU, HKU, CUHK …)</text>
+
+          <rect x="40" y="270" width="14" height="22" fill="#7a8595"/>
+          <text x="60" y="285" fill="#e6e2d3" font-family="Playfair Display" font-size="14">Inland universities · 内陆高校</text>
+
+          <!-- Destinations -->
+          <rect x="1140" y="30" width="14" height="50" fill="#c93a3a"/>
+          <text x="1130" y="50" fill="#e6e2d3" text-anchor="end" font-family="Playfair Display" font-size="14">Stay in Beijing · 留京</text>
+
+          <rect x="1140" y="110" width="14" height="60" fill="#3a9b9b"/>
+          <text x="1130" y="130" fill="#e6e2d3" text-anchor="end" font-family="Playfair Display" font-size="14">→ Shanghai · 沪</text>
+
+          <rect x="1140" y="200" width="14" height="50" fill="#d65484"/>
+          <text x="1130" y="220" fill="#e6e2d3" text-anchor="end" font-family="Playfair Display" font-size="14">→ Shenzhen / GZ · 深穗</text>
+
+          <rect x="1140" y="270" width="14" height="22" fill="#d4a017"/>
+          <text x="1130" y="285" fill="#e6e2d3" text-anchor="end" font-family="Playfair Display" font-size="14">→ Overseas · 海外</text>
+        </g>
+        <!-- Curves -->
+        <g fill="none" opacity="0.45">
+          <path d="M54,55 C500,55 700,55 1140,55"  stroke="#c93a3a" stroke-width="14"/>
+          <path d="M54,70 C400,70 700,135 1140,135" stroke="#c93a3a" stroke-width="9"/>
+          <path d="M54,76 C500,76 700,225 1140,225" stroke="#c93a3a" stroke-width="6"/>
+          <path d="M54,80 C420,80 700,280 1140,280" stroke="#c93a3a" stroke-width="3"/>
+
+          <path d="M54,130 C400,130 700,140 1140,140" stroke="#3a9b9b" stroke-width="20"/>
+          <path d="M54,143 C500,143 700,60 1140,60"   stroke="#3a9b9b" stroke-width="6"/>
+          <path d="M54,150 C500,150 700,225 1140,225" stroke="#3a9b9b" stroke-width="6"/>
+
+          <path d="M54,210 C500,210 700,220 1140,220" stroke="#d65484" stroke-width="16"/>
+          <path d="M54,222 C500,222 700,140 1140,140" stroke="#d65484" stroke-width="8"/>
+          <path d="M54,228 C500,228 700,283 1140,283" stroke="#d65484" stroke-width="4"/>
+
+          <path d="M54,278 C400,278 700,140 1140,140" stroke="#7a8595" stroke-width="6"/>
+          <path d="M54,285 C500,285 700,225 1140,225" stroke="#7a8595" stroke-width="6"/>
+          <path d="M54,289 C500,289 700,55  1140,55"  stroke="#7a8595" stroke-width="3"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Module 8 · Media / culture ─────────────────────────────── -->
+<section class="module" id="culture">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-tag"><span lang="en">Module 08 · Culture</span><span lang="zh">模块 08 · 文化</span></div>
+      <div>
+        <h2><span lang="en">Four cultural registers</span><span lang="zh">四种文化语调</span></h2>
+        <p class="section-lede">
+          <span lang="en">Northern political culture, Jiangnan literati commercialism, Lingnan-Cantonese mercantile pragmatism, Hong Kong&apos;s hybrid cosmopolitanism — these are not value judgments. They are cultural registers shaped by the same forces (geography, language, trade access, state proximity) that shaped the regional economies. Read each one on its own terms.</span>
+          <span lang="zh">北方政治文化、江南文士商业主义、岭南商贸务实主义、港式混合都市主义——这些不是价值判断,而是被同一组力量(地理、语言、贸易通道、国家距离)塑造出的文化语调。每一种都应以自身条件来阅读。</span>
+        </p>
+      </div>
+    </div>
+    <div class="card-row" id="cultureCards"></div>
+  </div>
+</section>
+
+<!-- ─── Module 9 · Infrastructure ─────────────────────────────── -->
+<section class="module" id="infra">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-tag"><span lang="en">Module 09 · Infrastructure</span><span lang="zh">模块 09 · 基础设施</span></div>
+      <div>
+        <h2><span lang="en">Infrastructure as silent legislator</span><span lang="zh">基础设施作为沉默立法者</span></h2>
+        <p class="section-lede">
+          <span lang="en">A high-speed rail line, a deep-water channel, a fiber backbone — once built, they reorganize who can do business with whom for the next half-century. Below: the four kinds of infrastructure that most differentiate the five regions, and what each kind does to the regional civilization stack.</span>
+          <span lang="zh">一条高铁、一道深水航道、一束光纤骨干——一旦建成,便在未来半个世纪里重新组织谁能与谁做生意。下文为最能区分五大区域的四类基础设施,以及它们对区域文明层叠所产生的作用。</span>
+        </p>
+      </div>
+    </div>
+    <div class="card-row" id="infraCards"></div>
+  </div>
+</section>
+
+<!-- ─── Module 10 · Future / simulator ─────────────────────────────── -->
+<section class="module" id="future">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-tag"><span lang="en">Module 10 · Simulator</span><span lang="zh">模块 10 · 模拟器</span></div>
+      <div>
+        <h2><span lang="en">Regional futures simulator</span><span lang="zh">区域未来模拟器</span></h2>
+        <p class="section-lede">
+          <span lang="en">Pick a region, a 2050 scenario, and tune three levers. The simulator scores six structural outcomes. It is a teaching tool for thinking about how state choices, demographic decline, and global trade conditions shape regional trajectories — not a forecast.</span>
+          <span lang="zh">选择区域、2050 情景,调节三个杠杆。模拟器给出六项结构性输出。它是用来理解国家选择、人口下行与全球贸易条件如何塑造区域轨迹的教学工具——而非预测。</span>
+        </p>
+      </div>
+    </div>
+
+    <div class="sim-shell">
+      <div class="sim-controls">
+        <h3><span lang="en">Inputs</span><span lang="zh">输入</span></h3>
+        <label><span lang="en">Region</span><span lang="zh">区域</span></label>
+        <select id="simRegion"></select>
+        <label><span lang="en">2050 scenario</span><span lang="zh">2050 情景</span></label>
+        <select id="simScenario"></select>
+        <label><span lang="en">State investment intensity</span><span lang="zh">国家投资强度</span></label>
+        <input type="range" id="simState" min="0" max="100" value="50"/>
+        <label><span lang="en">Trade openness</span><span lang="zh">贸易开放度</span></label>
+        <input type="range" id="simOpen" min="0" max="100" value="60"/>
+        <label><span lang="en">Migration acceptance</span><span lang="zh">移民接纳度</span></label>
+        <input type="range" id="simMigrate" min="0" max="100" value="50"/>
+      </div>
+      <div class="sim-output">
+        <h3><span lang="en">Structural outcomes (2050)</span><span lang="zh">结构性输出(2050)</span></h3>
+        <div id="simBars"></div>
+        <div class="sim-readout" id="simReadout"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── AI ─────────────────────────────── -->
+<section class="module" id="ai">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-tag"><span lang="en">AI · Geographer</span><span lang="zh">AI · 地理学家</span></div>
+      <div>
+        <h2><span lang="en">Ask the economic geographer</span><span lang="zh">向经济地理学家提问</span></h2>
+        <p class="section-lede">
+          <span lang="en">Five canned responses on regional structure. Free-text input falls back to a heuristic synthesizer over the same knowledge base. This is a reasoning aid, not a verdict on any region.</span>
+          <span lang="zh">五个关于区域结构的预设回应。自由文本输入将回退到同一知识库上的启发式合成器。它是推理辅助,不是对任何区域的裁决。</span>
+        </p>
+      </div>
+    </div>
+
+    <div class="ai-shell">
+      <div class="ai-prompts" id="aiPrompts"></div>
+      <div class="ai-input-row">
+        <input type="text" id="aiInput"
+          data-en-placeholder="Ask about Beijing, Shanghai, Pearl Delta, HK, regional dynamics..."
+          data-zh-placeholder="提问关于北京、上海、珠三角、香港、区域动态..."
+          placeholder="Ask about Beijing, Shanghai, Pearl Delta, HK, regional dynamics..."/>
+        <button id="aiSend"><span lang="en">Send</span><span lang="zh">发送</span></button>
+      </div>
+      <div class="ai-output" id="aiOutput">
+        <p><span lang="en"><em>Geographer · ready</em></span><span lang="zh"><em>地理学家 · 待命</em></span></p>
+        <p>
+          <span lang="en">Pick a question above, or type your own. I reason from geography, institutions, and incentives — not from regional stereotypes.</span>
+          <span lang="zh">从上方选择问题,或自行输入。我基于地理、制度与激励推理——不基于地域刻板印象。</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Guardrails ─────────────────────────────── -->
+<section class="module" id="guards">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-tag"><span lang="en">Guardrails</span><span lang="zh">防护栏</span></div>
+      <div>
+        <h2><span lang="en">What this platform refuses to do</span><span lang="zh">本平台拒绝做的事</span></h2>
+      </div>
+    </div>
+    <div class="guardrails">
+      <ul>
+        <li><span lang="en"><strong>No regional insults.</strong> &quot;Northerners are X, southerners are Y, Cantonese are Z, Shanghainese are W&quot; — every line of this kind is a category error in this site. People are not regions; tendencies are not destinies.</span>
+            <span lang="zh"><strong>不作地域贬损。</strong>"北方人 X、南方人 Y、广东人 Z、上海人 W"——本站视此类话语为范畴错误。人不等于地域,倾向不等于命运。</span></li>
+        <li><span lang="en"><strong>No determinism.</strong> Geography sets the cost gradient; political choices, infrastructure investments, and individual lives can and do bend the trend. Beijing was not always the capital. Shenzhen was a fishing village in 1980.</span>
+            <span lang="zh"><strong>不作地理决定论。</strong>地理设定成本梯度;但政治选择、基建投资与个人生命都能弯折趋势。北京并非一直是首都,深圳 1980 年还是一个渔村。</span></li>
+        <li><span lang="en"><strong>No nostalgia, no triumphalism.</strong> Pre-1949 Shanghai is not romanticized; post-1978 Shenzhen is not celebrated as inevitable. Both are read as outcomes of specific institutional and geographic conditions.</span>
+            <span lang="zh"><strong>不作怀旧,不作凯歌。</strong>1949 年前的上海不被浪漫化;1978 年后的深圳不被称为必然。两者皆作为具体制度与地理条件的产物来读。</span></li>
+        <li><span lang="en"><strong>No erasure of human cost.</strong> The migrant labor that built the Pearl and Yangtze deltas, the displaced communities of urban renewal, the social cost of a household-registration system — these are part of the structural story, not footnotes.</span>
+            <span lang="zh"><strong>不抹去人的代价。</strong>建造珠三角与长三角的流动劳工、城市更新中被迁离的社群、户籍制度的社会成本——皆为结构故事的一部分,非脚注。</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Footer ─────────────────────────────── -->
+<footer>
+  <div class="wrap foot-row">
+    <div>
+      <span lang="en">China Regional Civilization Systems · part of the </span>
+      <span lang="zh">中国区域文明系统 · </span>
+      <a href="https://psyverse.fun">Psyverse</a>
+      <span lang="zh"> 系列</span>
+      <span lang="en"> portfolio</span>
+      &nbsp;·&nbsp; © 2026 Gewenbo
+    </div>
+    <div class="links">
+      <a href="https://psyverse.fun">psyverse.fun</a>
+      <a href="https://pacific-rim-ports.psyverse.fun">pacific-rim-ports</a>
+      <a href="https://southward-migration.psyverse.fun">southward-migration</a>
+      <a href="https://civilization-waves.psyverse.fun">civilization-waves</a>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
